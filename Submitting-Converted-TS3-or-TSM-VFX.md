@@ -1,3 +1,9 @@
-If for some reason you are doing this yourself (please let me know before you do to avoid issues and conflicts), please follow these specific guidelines:
+If for some reason you are doing this yourself (please let me know before you do to avoid issues and conflicts), please follow these guidelines:
 1. Check the CustomVFXList.txt or Converted TS3 or TSM folder to make sure the VFX you are interested in is not converted already, and check with me to make sure it's not a project that's already being worked on or on the to-do list.
-2. You will follow the same guidelines in
+2. When converting the VFX the name and textures/meshes must remain _exactly_ the same, other than the texture/mesh instances. If you are altering the VFX, please instead rename the VFX with your creator name and submit them to the "Custom VFX" folder instead and follow the regular [submission guidelines](https://github.com/MizoreYukii/TS4-Custom-VFX-Resource/wiki/Submitting-Custom-VFX). If you are not sure you can make them the same, please [request](https://github.com/MizoreYukii/TS4-Custom-VFX-Resource/wiki/Requesting-Converted-TS3-TSM-VFX) the VFX instead.
+3. Fork the project, then after forking go to the "Converted TS3" or "Converted TSM" folder depending on which one it is.
+4. Inside the folder you chose create a new folder with the exact name of the VFX.
+5. In this folder submit the VFX package, the json, and the textures/meshes (as packages, extracted is fine to include as well).
+6. Make sure your mesh packages are clean of things like strings, as they are not necessary, and it is ideal to submit only the Model files and not include the Object Catalog or Object Definition, etc. If you do submit the Catalog and Definition as well, the object should be hidden from buy mode unless this is intentional or for user use.
+7. Make sure the texture/mesh packages have the exact same name as the VFX, but with
+6. Send a pull request and it will be added to the Git, then eventually merged and updated on the download page for users.
