@@ -1,4 +1,4 @@
-Welcome to the TS4-Custom-VFX-Resource wiki! Please read all related tutorials thoroughly. 
+Welcome to the TS4-Custom-VFX-Resource wiki! Please read all related tutorials thoroughly, and more will be added at a later date.
 
 **Current tutorials:**
 * [Submitting Custom VFX](https://github.com/MizoreYukii/TS4-Custom-VFX-Resource/wiki/Submitting-Custom-VFX)
