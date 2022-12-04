@@ -9,7 +9,7 @@ I recommend checking out the currently available VFX in-game (EA or custom) befo
 
 **If you _are_ submitting textures/meshes (please do this only if you know other creators will need it):**
 1. After forking go to the "Custom" folder in the project. This is where regular VFX or altered conversions go.
-2. Make sure your mesh packages are clean of things like strings, as they are not necessary, and it is ideal to submit only the Model files and not include the Object Catalog or Object Definition, etc. If you do submit the Catalog and Definition as well, the object should be hidden from buy mode unless this is intentional or for user use.
+2. Make sure your mesh packages are clean of things like strings, as they are not necessary, and it is ideal to submit only the Model and textures files and not include the Object Catalog or Object Definition, etc. If you do submit the Catalog and Definition as well, the object should be hidden from buy mode unless this is intentional or for user use.
 3. Make sure your effect and textures/meshes are already packaged together in _one_ package, either manually merged or merged using S4S (_not_ with the VFX Tool), and place them in the folder. Your VFX package name needs to be the exact VFX name you used when cloning.
 4. Send a pull request and it will be added to the Git, then eventually merged and updated on the download page for users.
 
